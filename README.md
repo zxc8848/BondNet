@@ -11,8 +11,9 @@ part in candidate construction and message passing but are excluded from
 bond-type supervision and scoring. A heavy-only joint model, an oracle
 hydrogen-count control, and a hard two-stage recipe are provided as comparators.
 
-- Paper: *BondNet: Molecular Bond Perception from 3D Coordinates with Explicit
-  Hydrogen Context* (Zhang & Zeng, revised manuscript).
+- Paper: [BondNet: molecular bond perception from 3D coordinates with explicit
+  hydrogen context](https://doi.org/10.1186/s13321-026-01329-9)
+  (Zhang & Zeng, *Journal of Cheminformatics*, 2026).
 - Checkpoints, split labels, external-cohort files and all result files:
   **Zenodo — [doi:10.5281/zenodo.23080342](https://doi.org/10.5281/zenodo.23080342)** (version `v4.1-revision`; the data and
   weight archives are byte-identical to the earlier version 10.5281/zenodo.23054626).
@@ -210,10 +211,11 @@ data directory configured).
 
 ```bibtex
 @article{bondnet2026,
-  title  = {BondNet: Molecular Bond Perception from 3D Coordinates with Explicit Hydrogen Context},
-  author = {Zhang, Xiaocheng and Zeng, Hui},
-  year   = {2026},
-  note   = {Revised manuscript}
+  title   = {BondNet: Molecular Bond Perception from 3D Coordinates with Explicit Hydrogen Context},
+  author  = {Zhang, Xiaocheng and Zeng, Hui},
+  journal = {Journal of Cheminformatics},
+  year    = {2026},
+  doi     = {10.1186/s13321-026-01329-9}
 }
 
 @misc{bondnet_zenodo_v41,
